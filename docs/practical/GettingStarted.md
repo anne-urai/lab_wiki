@@ -10,11 +10,11 @@ See [this](https://www.staff.universiteitleiden.nl/human-resources/new-staff?cf=
 
 # Getting started
 ### University-level
-- When your contract starts, you will get a LU account (email address, card for printing/library etc) through Eva Potters.
+- When your contract starts, you will get a LU account (email address, card for printing/library etc) through our secretariat.
 - See [these resources](https://www.staff.universiteitleiden.nl/research/phds/support-and-community/social-and-behavioural-sciences/psychology?cf=social-and-behavioural-sciences&cd=psychology) for connecting with other PhD students and postdocs in the university.
-- Talk to Anne about adding your project to the University's overview pages, see [here](https://www.staff.universiteitleiden.nl/communications--marketing/guidelines-and-support/website-and-web-editorial-team/changes-to-the-website/social-and-behavioural-sciences/psychology?cf=social-and-behavioural-sciences&cd=psychology#tab-2) for instructions.
+- Follow this [onboarding module](https://share.articulate.com/tnjRE82Xu3SdMGSlERD71) for the Institute of Psychology.
 
-### Unit (aka department)-level
+### Unit (aka department)-level, i.e. Cognitive Psychology
 - Ask secretary [Anna Forlani Potters](https://www.universiteitleiden.nl/en/staffmembers/anna-forlani#tab-1) to be added to the _FSW - Cogpsy_ mailing list. 
 - The _Working in Cognitive Psychology_ Teams channel is important to connect with the department, and has a good [wiki](https://leidenuniv1.sharepoint.com/:w:/r/sites/WorkingatCognitivePsychology/_layouts/15/Doc.aspx?sourcedoc=%7BC4830FD4-6B03-4DE6-A3BE-26EE87D5F27D%7D&file=WIKI%20Cognitive%20Psychology.docx&action=default&mobileredirect=true) with a lot of department-related information, including a **manual for newcomers** and information on who is who.
 - Ask Anne to add you to the CogPsy Signal group, for social stuff (e.g. going for lunch with the dept).
@@ -28,7 +28,7 @@ See [this](https://www.staff.universiteitleiden.nl/human-resources/new-staff?cf=
 - Anne will add you to the lab calendar (where you can see lab events, talks etc). In Outlook, it should appear under 'My calendars', where you can make it visible. See [this message](https://teams.microsoft.com/l/message/19:a8af709ab8be42e9a806343151da6341@thread.tacv2/1794324441379?tenantId=ca2a7f76-dbd7-4ec0-9108-6b3d524fb7c8&groupId=6b5150d7-29f6-40da-9e5c-b398b757e449&parentMessageId=1787310694661&teamName=CoCoSys%20lab%20chat&channelName=General%20CoCoSys&createdTime=1794324441379) for adding the lab calendar to your own calendar overview outside of Outlook.
 - We will schedule an onboarding session, specifically to together write our _Mentoring agreement together_, ideally in the first weeks of you joining the lab.
 - Geting organised: my setup is Zotero for papers, Obsidian for notes/planning, GitHub projects for project tracking, MS Teams for quick communication.
-- Familiarize yourself with the contents of this wiki, and tell me how it can be improved!
+- Familiarize yourself with the contents of this wiki, and tell me how it can be improved.
 
 ## Useful mailing lists, groups etc
 - All research support at Leiden University starts [here](https://www.researchsupport.universiteitleiden.nl/).
@@ -39,8 +39,7 @@ See [this](https://www.staff.universiteitleiden.nl/human-resources/new-staff?cf=
 - CCN-NL for cogneuro
 
 #### Climate psychology
-- [`Brick-lab`](https://groups.google.com/g/brick-lab/c/n--Vb7py0Ro/m/eA36Z66iBAAJ) for environmental psychology (see [further envpsych mailing lists](https://www.cameronbrick.com/should-i-get-a-phd) on Cameron's website), email Anna Bosshard
-- `NYU climate psychology working group`, email Danielle Goldwert
+- [`Brick-lab`](https://groups.google.com/g/brick-lab/c/n--Vb7py0Ro/m/eA36Z66iBAAJ) for environmental psychology (see [further envpsych mailing lists](https://www.cameronbrick.com/should-i-get-a-phd) on Cameron's website), email Anna Bosshard.
 
 ## Language
 The lab language is English. Any professional conversation, oral and written, during work activities must be in English: these include presentations and discussion at lab meetings, scientific output, and email exchanges. The institutional language at Leiden University and in the Cognitive Psychology Unit is English; nonetheless, many administrative exchanges and Dutch bureaucracy are still in Dutch. 
