@@ -61,9 +61,15 @@ See essential readings in Anne's [climate psychology](https://anneurai.net/clima
 - Pizziol V, Tavoni A (2024) From niches to norms: the promise of social tipping interventions to scale climate action. npj Clim Action 3:1–8.
 - Lenton TM et al. (2025) A method to identify positive tipping points to accelerate low-carbon transitions and actions to trigger them. Sustain Sci.
 - Hansson A, Anshelm J, Haikola S (2025) A race to the tip—revisiting societal tipping points in the public climate debate. Dialogues on Climate Change Available.
+- Centola D et al. (2018) Experimental evidence for tipping points in social convention. Science.
+- Mlakar Ž et al. (2026) Consistently refusing to go along both helps and hinders minorities to induce social tipping. Sci Rep.
+- Ehret S et al. (2022) Group identities can undermine social tipping after intervention. Nat Hum Behav.
+
 
 ### Formal models of social dynamics
 - Models of Social Dynamics, by Paul Smaldino. https://learn.culturalevolutionsociety.org/social_dynamics_module/
+- Ye M et al. (2021) Collective patterns of social diffusion are shaped by individual inertia and trend-seeking. Nat Comm.
+
 
 ### Human perceptions of change
 - Liu G, Snell JC, Griffiths TL, Dubey R (2025) Binary climate data visuals amplify perceived impact of climate change. Nat Hum Behav:1–10.
